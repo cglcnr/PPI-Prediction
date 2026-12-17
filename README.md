@@ -106,9 +106,9 @@ The encoded protein representations and corresponding labels are saved as:
 These arrays are used as input to the model training stage.
 
 ## Repository Structure
-
-
-.
+```text
+PPI-Prediction/
+│
 ├── notebooks/
 │   ├── 01_lz_distances_demo.ipynb
 │   ├── 02_random_negative_sampling_after_LZ.ipynb
@@ -117,21 +117,25 @@ These arrays are used as input to the model training stage.
 │   └── 05_baseline_model_evaluation.ipynb
 │
 ├── data/
-│   ├── raw/
-│      ├── positive_interactions/
-│      │   ├── InteractedPairOne.fasta
-│      │   └── InteractedPairTwo.fasta
-│      │
-│      └── subcellular_localization/
-│          ├── cytoplasm.fasta
-│          ├── endoplasmicReticulum.fasta
-│          ├── golgiApparatus.fasta
-│          ├── lysosome.fasta
-│          ├── mitochondrion.fasta
-│          ├── peroxisome.fasta
-│          └── nucleus.fasta
+│   └── raw/
+│       ├── positive_interactions/
+│       │   ├── InteractedPairOne.fasta
+│       │   └── InteractedPairTwo.fasta
+│       │
+│       └── subcellular_localization/
+│           ├── cytoplasm.fasta
+│           ├── endoplasmicReticulum.fasta
+│           ├── golgiApparatus.fasta
+│           ├── lysosome.fasta
+│           ├── mitochondrion.fasta
+│           ├── peroxisome.fasta
+│           └── nucleus.fasta
 │
+├── .gitignore
 └── README.md
+```
+
+
 
 **The example FASTA files are included in the repository. Intermediate data, trained model files, and evaluation outputs are generated during execution and are not included by default.**
 
