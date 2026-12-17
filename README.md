@@ -245,15 +245,14 @@ The data/processed/, models/, and results/ directories are created as needed whe
 
 The notebooks save their generated files in the following locations:
 
-Directory                            Generated files
 
-data/processed/                      LZ distance matrices, negative pair dataset, and CT feature arrays
+data/processed/ --> LZ distance matrices, negative pair dataset, and CT feature arrays
 
-data/processed/splits/               Training, validation, and test datasets
+data/processed/splits/ --> Training, validation, and test datasets
 
-models/                              Trained baseline CNN–LSTM model
+models/ --> Trained baseline CNN–LSTM model
 
-results/                             ROC curve plot and ROC data
+results/ --> ROC curve plot and ROC data
 
 Run the notebooks in the specified order to generate the required intermediate files and outputs.
 
